@@ -1,0 +1,44 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #001f3f 0%, #ff851b 100%);
+    display: flex;
+    justify-content: center;
+    color: white;
+}
+
+.grain {
+    position: fixed;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    opacity: 0.1;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.container { width: 90%; max-width: 650px; padding: 50px 0; z-index: 2; }
+
+header { text-align: center; margin-bottom: 30px; }
+.logo span { color: #ff851b; filter: brightness(1.2); }
+
+.search-box { display: flex; gap: 10px; margin-bottom: 20px; }
+
+input {
+    flex: 1; padding: 12px; border-radius: 8px; border: none; outline: none;
+}
+
+button {
+    padding: 12px 20px; border-radius: 8px; border: none; 
+    background: #001f3f; color: white; cursor: pointer; font-weight: bold;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.95); color: #222;
+    padding: 15px; border-radius: 10px; margin-bottom: 15px;
+}
+
+.cite {
+    background: #eee; padding: 10px; border-left: 4px solid #ff851b;
+    margin-top: 10px; font-size: 0.85rem; cursor: pointer;
+}           
